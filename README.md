@@ -3,9 +3,9 @@
 A simple, rule-driven chatbot developed using Python. It employs JSON for data storage and difflib for approximate matching,along with a randomized fallback mechanism.
 
 ## Features
-    * **JSON** : Easily update knowledge base without code changes.
-    * **Approximate Matching** : Handles typos using Python's *difflib*
-    * **Randomized Fallbacks** : Engaging responses when input is unrecognized.
+    1. **JSON** : Easily update knowledge base without code changes.
+    2. **Approximate Matching** : Handles typos using Python's *difflib*
+    3. **Randomized Fallbacks** : Engaging responses when input is unrecognized.
 
 ## Setup
 
